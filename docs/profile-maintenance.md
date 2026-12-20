@@ -4,11 +4,9 @@ The profile is the root `README.md`. It is written in English for recruiters and
 
 ## Visual assets
 
-- `assets/header-{light,dark}.svg` — original vector header with a system-flow motif.
-- `assets/stack/<technology>-{light,dark}.svg` — individual technology tiles (actual brand icon glyph, name, short role label).
-- The four-icon group layout wraps on narrow screens instead of shrinking a whole strip.
-- Icon glyphs come from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0) and [Devicon](https://github.com/devicons/devicon) (MIT; gRPC). The tiles and color palette are original. See `assets/stack/ICON-LICENSES.md`.
-- All icons are local, with no runtime CDN dependency. Update both theme variants together and review mobile wrapping.
+- The original animated headers in `assets/header-{light,dark}.svg` have static `-still.svg` variants for reduced motion. Update both themes and their stills together.
+- Stack rows use five original local line icons. The earlier branded tiles remain in `assets/stack/` with their credits.
+- The contribution snake uses the existing output branch and runs independently of the header.
 
 ## Activity cards
 
