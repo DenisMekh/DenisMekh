@@ -13,7 +13,7 @@ I build backend services and internal developer tools at **T-Bank** and study co
 
 [**Talk to me about AI engineering roles or collaborations ↗**](https://t.me/DenisMekhnetsov) · [All repositories](https://github.com/DenisMekh?tab=repositories)
 
-## [Only Studio 9.0](https://github.com/DenisMekh/Only-Studio) · 3D filmmaking in Codex
+## [Only Studio](https://github.com/DenisMekh/Only-Studio) &nbsp; <a href="https://github.com/DenisMekh/Only-Studio/releases/latest"><img src="https://raw.githubusercontent.com/DenisMekh/Only-Studio/main/docs/release.svg" width="302" alt="Latest Only Studio release and MCP tool count"></a>
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/DenisMekh/Only-Studio/media/only-studio-9.mp4">
@@ -28,30 +28,53 @@ I build backend services and internal developer tools at **T-Bank** and study co
   <a href="https://raw.githubusercontent.com/DenisMekh/Only-Studio/media/only-studio-9.mp4"><b>Download the film with sound ↓</b></a> · 12 s · MP4 · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#one-frame-two-lighting-setups">Compare two lighting setups</a>
 </p>
 
-For this film, I combined UMBRA shots with a WebGL preview of First Light. [Studio 9.0](https://github.com/DenisMekh/Only-Studio/releases/tag/v9.0.0) synthesized the music and sound effects locally. Listen for the 18-frame pause in the score as the crown clicks.
+I combined the UMBRA watch scene with a WebGL preview of First Light for this **Studio 9** film. Listen for the click of the crown. The score drops out for 18 frames to make room for it.
 
 **What if the crown turns eight frames later?** The [timing test](https://github.com/DenisMekh/Only-Studio/blob/v9.0.0/tests/test_workflow9.py#L72-L92) checks that the click and the pause in the music move with it while the original timeline stays intact. The [export test](https://github.com/DenisMekh/Only-Studio/blob/v9.0.0/tests/test_workflow9.py#L242-L269) checks the MP4 and its audio tracks, then confirms that an identical request reuses the same file.
 
 <p align="center">
-  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode"><img src="./assets/only-studio/scenes.webp" width="880" alt="Frames from three Only Studio demos. LUMEN, a perfume bottle in widescreen. TONE, headphones in portrait. ORBIT, a square kinetic sculpture."></a>
+  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#five-product-scenes"><img src="https://raw.githubusercontent.com/DenisMekh/Only-Studio/media/collection.webp" width="880" alt="LUMEN in emerald glass, TONE in brushed aluminium and ORBIT in copper with a marbled core."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#install-in-codex"><b>Install in Codex</b></a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode">Try TONE</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md">89 MCP tools</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/LICENSE">Personal use license</a>
+  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#install-in-codex"><b>Install in Codex</b></a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode">Try TONE</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md">MCP catalog</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/LICENSE">Personal use license</a>
 </p>
 
-## More projects
+## [BrandRadar](https://github.com/DenisMekh/BrandRadar) · Brand monitoring
 
 <p align="center">
-  <a href="https://github.com/DenisMekh/BrandRadar"><img src="./assets/BrandRadar.svg" width="378" alt="BrandRadar — NLP and brand monitoring with ruBERT, SBERT and DBSCAN"></a>
-  <a href="https://github.com/DenisMekh/Lotty-A-B-testing-platform"><img src="./assets/Lotty.svg" width="378" alt="Lotty — A/B testing with Go, PostgreSQL and Grafana"></a>
+  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/media/brandradar.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DenisMekh/DenisMekh/media/brandradar.jpg">
+      <img src="https://raw.githubusercontent.com/DenisMekh/DenisMekh/media/brandradar.webp" width="880" alt="Three reports of a login failure converge into one story, then a spike triggers a Telegram alert.">
+    </picture>
+  </a>
 </p>
 
-**BrandRadar · Is one story spreading, or are there dozens of incidents?**  
-BrandRadar groups similar posts across news sites, RSS feeds and Telegram using SBERT embeddings and DBSCAN. Two ruBERT models check whether each mention is relevant and how it portrays the brand. [Inspect the models ↗](https://github.com/DenisMekh/BrandRadar#ml-models)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/media/brandradar.mp4"><b>Download the film with sound ↓</b></a> · 12 s · MP4 · <a href="https://github.com/DenisMekh/BrandRadar#ml-models">Inspect the models</a>
+</p>
 
-**Lotty · Will the same user see the same variant tomorrow?**  
-Lotty assigns users deterministically, links events to the variant they saw, and monitors safety thresholds during an experiment. [Run the test scenarios ↗](https://github.com/DenisMekh/Lotty-A-B-testing-platform/blob/main/demo/MANUAL_REQUIRED.md) · [Architecture](https://github.com/DenisMekh/Lotty-A-B-testing-platform/tree/main/docs/architecture)
+**Three reports. How many incidents?** In this example, a web article, an RSS item and a Telegram post describe the same login outage. BrandRadar uses ruBERT to check relevance and sentiment, then groups related mentions with SBERT and DBSCAN.
+
+## [Lotty](https://github.com/DenisMekh/Lotty-A-B-testing-platform) · A/B testing
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/media/lotty.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DenisMekh/DenisMekh/media/lotty.jpg">
+      <img src="https://raw.githubusercontent.com/DenisMekh/DenisMekh/media/lotty.webp" width="880" alt="One visitor follows path A twice while the experiment settings stay the same.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/media/lotty.mp4"><b>Download the film with sound ↓</b></a> · 12 s · MP4 · <a href="https://github.com/DenisMekh/Lotty-A-B-testing-platform/tree/main/docs/architecture">Explore the architecture</a>
+</p>
+
+**What will a returning visitor see?** With the same user ID and experiment settings, Lotty assigns the same variant on both visits. The platform links events to that decision and monitors safety thresholds. [Run the test scenarios ↗](https://github.com/DenisMekh/Lotty-A-B-testing-platform/blob/main/demo/MANUAL_REQUIRED.md)
+
+<sub>Both films use illustrative data to show how the systems work.</sub>
 
 ## Engineering stack
 
