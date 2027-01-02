@@ -16,7 +16,7 @@ I build backend services and internal developer tools at **T-Bank** and study co
 ## [Only Studio](https://github.com/DenisMekh/Only-Studio) · Filmmaking in Codex
 
 <p align="center">
-  <a href="https://github.com/DenisMekh/DenisMekh/blob/main/assets/only-studio/umbra.mp4">
+  <a href="https://github.com/DenisMekh/Only-Studio">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/only-studio/cover.jpg">
       <img src="./assets/only-studio/preview.webp" width="880" alt="Only Studio. The O opens into a mechanical watch, revealing the gears and an exploded view of the case.">
@@ -25,7 +25,7 @@ I build backend services and internal developer tools at **T-Bank** and study co
 </p>
 
 <p align="center">
-  <a href="https://github.com/DenisMekh/DenisMekh/blob/main/assets/only-studio/umbra.mp4"><b>UMBRA · Full film ↗</b></a> · 15 s · 720p · Silent MP4 · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md?plain=1#L92-L98">Astra engine, now in Classic</a>
+  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/main/assets/only-studio/umbra.mp4"><b>Download UMBRA ↓</b></a> · 15 s · 720p · Silent MP4 · 7.5 MB · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md?plain=1#L92-L98">Astra engine, now in Classic</a>
 </p>
 
 I built a Codex plugin that runs a local video pipeline through MCP. Pick a 3D scene, compare five cuts and export an MP4 with sound. [Version 8](https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/CHANGELOG.md) added 26 tools for editing and shot direction, bringing the total to 81.
@@ -37,7 +37,7 @@ I built a Codex plugin that runs a local video pipeline through MCP. Pick a 3D s
 </p>
 
 <p align="center">
-  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#install-in-codex"><b>Install in Codex</b></a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode">Try TONE</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/CHANGELOG.md">Release notes</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/LICENSE">Personal use only</a>
+  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#install-in-codex"><b>Install in Codex</b></a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode">Try TONE</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md">Tool catalog</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/LICENSE">Personal use license</a>
 </p>
 
 ## More projects
