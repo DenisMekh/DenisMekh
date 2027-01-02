@@ -7,13 +7,40 @@
   </picture>
 </p>
 
-**I build AI agents that can check their own work.** I use retrieval-augmented generation (RAG) to find relevant context, connect models to tools through MCP, and build harnesses that run tests and feed failures back to the agent.
+**I’m an AI Engineer building tools that let agents check their work.** My latest project, [Only Studio](https://github.com/DenisMekh/Only-Studio), lets an agent direct a 3D scene, revise a shot and verify the exported film.
 
-At **T-Bank**, I build backend services and internal developer tools. I also study computer science at **HSE University**.
+I build backend services and internal developer tools at **T-Bank** and study computer science at **HSE University**.
 
-[**Talk to me on Telegram ↗**](https://t.me/DenisMekhnetsov) · [Explore my repositories](https://github.com/DenisMekh?tab=repositories)
+[**Talk to me about AI engineering roles or collaborations ↗**](https://t.me/DenisMekhnetsov) · [All repositories](https://github.com/DenisMekh?tab=repositories)
 
-## Selected work
+## [Only Studio](https://github.com/DenisMekh/Only-Studio) · Filmmaking in Codex
+
+<p align="center">
+  <a href="https://github.com/DenisMekh/DenisMekh/blob/main/assets/only-studio/umbra.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/only-studio/cover.jpg">
+      <img src="./assets/only-studio/preview.webp" width="880" alt="Only Studio. The O opens into a mechanical watch, revealing the gears and an exploded view of the case.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenisMekh/DenisMekh/blob/main/assets/only-studio/umbra.mp4"><b>UMBRA · Full film ↗</b></a> · 15 s · 720p · Silent MP4 · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md?plain=1#L92-L98">Astra engine, now in Classic</a>
+</p>
+
+I built a Codex plugin that runs a local video pipeline through MCP. Pick a 3D scene, compare five cuts and export an MP4 with sound. [Version 8](https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/CHANGELOG.md) added 26 tools for editing and shot direction, bringing the total to 81.
+
+**What happens when a title lands too close to the edge?** The [integration test](https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/tests/smoke_editions.py#L329-L383) puts it there on purpose, checks for a warning, moves the title and verifies that the original edit is still available. The [export test](https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/tests/smoke_editions.py#L260-L273) checks the frame count and checksum and looks for the timeline and audio mix.
+
+<p align="center">
+  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode"><img src="./assets/only-studio/scenes.webp" width="880" alt="Frames from three Only Studio demos. LUMEN, a perfume bottle in widescreen. TONE, headphones in portrait. ORBIT, a square kinetic sculpture."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#install-in-codex"><b>Install in Codex</b></a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode">Try TONE</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/CHANGELOG.md">Release notes</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/LICENSE">Personal use only</a>
+</p>
+
+## More projects
 
 <p align="center">
   <a href="https://github.com/DenisMekh/BrandRadar"><img src="./assets/BrandRadar.svg" width="378" alt="BrandRadar — NLP and brand monitoring with ruBERT, SBERT and DBSCAN"></a>
@@ -27,7 +54,6 @@ BrandRadar groups similar posts across news sites, RSS feeds and Telegram using 
 Lotty assigns users deterministically, links events to the variant they saw, and monitors safety thresholds during an experiment. [Run the test scenarios ↗](https://github.com/DenisMekh/Lotty-A-B-testing-platform/blob/main/demo/MANUAL_REQUIRED.md) · [Architecture](https://github.com/DenisMekh/Lotty-A-B-testing-platform/tree/main/docs/architecture)
 
 ## Engineering stack
-
 
 <img src="./assets/agents.svg" width="18" align="absmiddle" alt=""> **Agents** · Claude, OpenAI API, Codex, MCP, agent harnesses and tool calling
 
