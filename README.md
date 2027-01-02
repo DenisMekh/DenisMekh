@@ -13,31 +13,31 @@ I build backend services and internal developer tools at **T-Bank** and study co
 
 [**Talk to me about AI engineering roles or collaborations ↗**](https://t.me/DenisMekhnetsov) · [All repositories](https://github.com/DenisMekh?tab=repositories)
 
-## [Only Studio](https://github.com/DenisMekh/Only-Studio) · Filmmaking in Codex
+## [Only Studio 9.0](https://github.com/DenisMekh/Only-Studio) · 3D filmmaking in Codex
 
 <p align="center">
-  <a href="https://github.com/DenisMekh/Only-Studio">
+  <a href="https://raw.githubusercontent.com/DenisMekh/Only-Studio/media/only-studio-9.mp4">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/only-studio/cover.jpg">
-      <img src="./assets/only-studio/preview.webp" width="880" alt="Only Studio. The O opens into a mechanical watch, revealing the gears and an exploded view of the case.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DenisMekh/Only-Studio/media/only-studio-9.jpg">
+      <img src="https://raw.githubusercontent.com/DenisMekh/Only-Studio/media/only-studio-9.webp" width="880" alt="Only Studio 9. The camera moves through the 9 to a watch crown. An eclipse crosses the dial, then the case opens to reveal the movement.">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/main/assets/only-studio/umbra.mp4"><b>Download UMBRA ↓</b></a> · 15 s · 720p · Silent MP4 · 7.5 MB · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md?plain=1#L92-L98">Astra engine, now in Classic</a>
+  <a href="https://raw.githubusercontent.com/DenisMekh/Only-Studio/media/only-studio-9.mp4"><b>Download the film with sound ↓</b></a> · 12 s · MP4 · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#one-frame-two-lighting-setups">Compare two lighting setups</a>
 </p>
 
-I built a Codex plugin that runs a local video pipeline through MCP. Pick a 3D scene, compare five cuts and export an MP4 with sound. [Version 8](https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/CHANGELOG.md) added 26 tools for editing and shot direction, bringing the total to 81.
+For this film, I combined UMBRA shots with a WebGL preview of First Light. [Studio 9.0](https://github.com/DenisMekh/Only-Studio/releases/tag/v9.0.0) synthesized the music and sound effects locally. Listen for the 18-frame pause in the score as the crown clicks.
 
-**What happens when a title lands too close to the edge?** The [integration test](https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/tests/smoke_editions.py#L329-L383) puts it there on purpose, checks for a warning, moves the title and verifies that the original edit is still available. The [export test](https://github.com/DenisMekh/Only-Studio/blob/v8.0.0/tests/smoke_editions.py#L260-L273) checks the frame count and checksum and looks for the timeline and audio mix.
+**What if the crown turns eight frames later?** The [timing test](https://github.com/DenisMekh/Only-Studio/blob/v9.0.0/tests/test_workflow9.py#L72-L92) checks that the click and the pause in the music move with it while the original timeline stays intact. The [export test](https://github.com/DenisMekh/Only-Studio/blob/v9.0.0/tests/test_workflow9.py#L242-L269) checks the MP4 and its audio tracks, then confirms that an identical request reuses the same file.
 
 <p align="center">
   <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode"><img src="./assets/only-studio/scenes.webp" width="880" alt="Frames from three Only Studio demos. LUMEN, a perfume bottle in widescreen. TONE, headphones in portrait. ORBIT, a square kinetic sculpture."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#install-in-codex"><b>Install in Codex</b></a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode">Try TONE</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md">Tool catalog</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/LICENSE">Personal use license</a>
+  <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#install-in-codex"><b>Install in Codex</b></a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/docs/english.md#standalone-mode">Try TONE</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/plugins/only-studio/skills/only-studio/references/catalog.md">89 MCP tools</a> · <a href="https://github.com/DenisMekh/Only-Studio/blob/main/LICENSE">Personal use license</a>
 </p>
 
 ## More projects
