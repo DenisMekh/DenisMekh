@@ -43,19 +43,19 @@ I combined the UMBRA watch scene with a WebGL preview of First Light for this **
 ## [BrandRadar](https://github.com/DenisMekh/BrandRadar) · Brand monitoring
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/fc321607ccff61a9949b673403b43ccad898f071/brandradar.mp4">
+  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/1312a088c8105533ca7d3f164ea308ae73cfb096/brandradar.mp4">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DenisMekh/DenisMekh/fc321607ccff61a9949b673403b43ccad898f071/brandradar.jpg">
-      <img src="https://raw.githubusercontent.com/DenisMekh/DenisMekh/fc321607ccff61a9949b673403b43ccad898f071/brandradar.webp" width="880" alt="Three reports of a login failure converge into one story, then a spike triggers a Telegram alert.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DenisMekh/DenisMekh/1312a088c8105533ca7d3f164ea308ae73cfb096/brandradar.jpg">
+      <img src="https://raw.githubusercontent.com/DenisMekh/DenisMekh/1312a088c8105533ca7d3f164ea308ae73cfb096/brandradar.webp" width="880" alt="Three reports of a login failure converge into one story, then a spike triggers a Telegram alert.">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/fc321607ccff61a9949b673403b43ccad898f071/brandradar.mp4"><b>Download the film with sound ↓</b></a> · 12 s · MP4 · <a href="https://github.com/DenisMekh/BrandRadar#ml-models">Inspect the models</a>
+  <a href="https://raw.githubusercontent.com/DenisMekh/DenisMekh/1312a088c8105533ca7d3f164ea308ae73cfb096/brandradar.mp4"><b>Download the film with sound ↓</b></a> · 12 s · MP4 · <a href="https://github.com/DenisMekh/BrandRadar#ml-models">Inspect the models</a>
 </p>
 
-**Three reports. How many incidents?** In this example, a web article, an RSS item and a Telegram post describe the same login outage. BrandRadar uses ruBERT to check relevance and sentiment, then groups related mentions with SBERT and DBSCAN.
+**Three reports. How many incidents?** In this example, a web article, an RSS item and a Telegram post describe the same login outage. BrandRadar uses ruBERT to assess relevance and sentiment. SBERT and HDBSCAN group similar reports, while a separate detector looks for shifts in sentiment.
 
 ## [Lotty](https://github.com/DenisMekh/Lotty-A-B-testing-platform) · A/B testing
 
